@@ -472,8 +472,8 @@
     /* Slide 8 封底 */
     .closing-grid {
       display: grid;
-      grid-template-columns: 1.4fr 1fr;
-      gap: 48px;
+      grid-template-columns: 1.12fr 1fr;
+      gap: 36px;
       align-items: center;
     }
 
@@ -495,32 +495,39 @@
       color: var(--text-main);
     }
 
+    .qr-group {
+      display: flex;
+      gap: 18px;
+      justify-content: flex-end;
+    }
+
     .qr-card {
       background: #ffffff;
       color: #090b10;
       border-radius: 14px;
-      padding: 24px;
+      padding: 18px;
       text-align: center;
-      width: 260px;
-      margin-left: auto;
+      width: 215px;
+      margin-left: 0;
       box-shadow: 0 20px 50px rgba(0, 0, 0, 0.6);
     }
 
     .qr-card img {
-      width: 190px;
-      height: auto;
+      width: 164px;
+      height: 164px;
       display: block;
-      margin: 0 auto 12px;
+      margin: 0 auto 10px;
       border-radius: 8px;
     }
 
     .qr-card p {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
+      margin-bottom: 2px;
     }
 
     .qr-card span {
-      font-size: 12px;
+      font-size: 11px;
       color: #6b7280;
     }
 
@@ -639,8 +646,8 @@
               <span>喀什市就业创业孵化园 206 室</span>
             </div>
             <div>
-              <strong>主理顾问</strong>
-              <span>小洋 · 数字增长与短视频导演</span>
+              <strong>商务对接</strong>
+              <span>小洋 · 客户业务经理</span>
             </div>
             <div>
               <strong>服务模式</strong>
@@ -921,14 +928,21 @@
             <div class="closing-items">
               <div><strong>机构驻地：</strong>喀什市就业创业孵化园 206 室（诚邀莅临品茗洽谈）</div>
               <div><strong>合作专线：</strong><span style="color: var(--gold-light); font-weight: 700; font-size: 18px;">181-0755-0412</span>（手机同微信）</div>
-              <div><strong>主理顾问：</strong>小洋 · 喀什短视频导演 / 数字增长顾问</div>
+              <div><strong>商务对接：</strong>小洋 · 新疆蔚蓝业务经理</div>
             </div>
           </div>
 
-          <div class="qr-card">
-            <img src="./assets/wechat-qr.jpg" alt="小洋微信二维码" />
-            <p>微信扫码 · 预约免费门店诊断</p>
-            <span>请备注：门店名称 / 所属行业</span>
+          <div class="qr-group">
+            <div class="qr-card">
+              <img src="./assets/h5-qr.png" alt="互动方案网页二维码" />
+              <p>扫码进入互动方案</p>
+              <span>在线测算门店省钱账单</span>
+            </div>
+            <div class="qr-card">
+              <img src="./assets/wechat-qr-clean.png?v=20261208" alt="新疆蔚蓝业务经理微信二维码" />
+              <p>扫码添加业务经理</p>
+              <span>申请免费脚本与样片试拍</span>
+            </div>
           </div>
         </div>
       </div>
